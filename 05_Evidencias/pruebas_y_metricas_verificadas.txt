@@ -1,0 +1,27 @@
+EFT SCY1102 — VERIFICACIÓN LOCAL DEL PROTOTIPO
+
+Fuente: versión reproducible del paquete EP5–EP6 previamente corregido.
+
+Comandos ejecutados desde la carpeta 06_Prototipo_Codigo:
+  python -m unittest discover -s tests -v
+  python ejecutar_demo.py
+
+PRUEBAS: 8 ejecutadas, 8 aprobadas.
+Resultados de metricas_SIMULADAS.json:
+  registros_total = 5792
+  registros_entrenamiento = 4608
+  registros_prueba = 1184
+  mae_baseline_min = 4.49
+  mae_regresion_lineal_min = 1.615
+  mae_modelo_min (RF) = 1.722
+  brecha_mae_centro_periferia_ridge_pct = 21.29
+  brecha_mae_centro_periferia_random_forest_pct = 18.88
+  registros_alerta_prioritario_random_forest = 426
+  registros_alerta_prioritario_ridge = 457
+
+COMPROBACIÓN DE HONESTIDAD DE EVIDENCIAS:
+- Los datos fueron fabricados, NO corresponden a una red real ni a una validación bip! real.
+- Los 8 tests verifican integridad técnica básica, NO aprobación, seguridad en producción ni validez externa.
+- La captura de Streamlit es evidencia de ejecución local que proporcionó el equipo.
+- La captura de Trello muestra tareas/estados, no un historial probado de sprints.
+- Ni el PDF ni el PPT afirman un piloto aprobado o una reducción real de espera.
